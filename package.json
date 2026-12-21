@@ -4,7 +4,7 @@
   "private": true,
   "main": "dist-electron/electron/main.js",
   "description": "A local-first pixel companion for blowing off steam at AI coding agents without interrupting their work.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/giftedunicorn/sbai#readme",
   "repository": {
     "type": "git",

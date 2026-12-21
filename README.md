@@ -1,7 +1,7 @@
 # Mouthpiece.EXE
 
 [![CI](https://github.com/giftedunicorn/sbai/actions/workflows/ci.yml/badge.svg)](https://github.com/giftedunicorn/sbai/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/github/license/giftedunicorn/sbai)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red)](LICENSE)
 [![Electron 43](https://img.shields.io/badge/Electron-43-47848f?logo=electron&logoColor=white)](https://www.electronjs.org/)
 [![Local first](https://img.shields.io/badge/data-local--first-2f855a)](#security-and-privacy-boundaries)
 
@@ -98,4 +98,4 @@ Focused, verifiable contributions are welcome. Read the [contribution guide](CON
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
